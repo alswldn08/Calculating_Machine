@@ -1,9 +1,9 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\jiwoo\\source\\repos\\CalculatingMachineC#\\",
+  "WorkspaceRootPath": "C:\\Users\\jiwoo\\Calculating_Machine\\CalculatingMachineC#\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{B84D735C-2BF3-40BF-930B-E2949232FB3B}|CalculatingMachineC#\\CalculatingMachineC#.csproj|c:\\users\\jiwoo\\source\\repos\\calculatingmachinec#\\calculatingmachinec#\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{B84D735C-2BF3-40BF-930B-E2949232FB3B}|CalculatingMachineC#\\CalculatingMachineC#.csproj|c:\\users\\jiwoo\\calculating_machine\\calculatingmachinec#\\calculatingmachinec#\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B84D735C-2BF3-40BF-930B-E2949232FB3B}|CalculatingMachineC#\\CalculatingMachineC#.csproj|solutionrelative:calculatingmachinec#\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -20,11 +20,11 @@
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\jiwoo\\source\\repos\\CalculatingMachineC#\\CalculatingMachineC#\\Program.cs",
+              "DocumentMoniker": "C:\\Users\\jiwoo\\Calculating_Machine\\CalculatingMachineC#\\CalculatingMachineC#\\Program.cs",
               "RelativeDocumentMoniker": "CalculatingMachineC#\\Program.cs",
-              "ToolTip": "C:\\Users\\jiwoo\\source\\repos\\CalculatingMachineC#\\CalculatingMachineC#\\Program.cs",
+              "ToolTip": "C:\\Users\\jiwoo\\Calculating_Machine\\CalculatingMachineC#\\CalculatingMachineC#\\Program.cs",
               "RelativeToolTip": "CalculatingMachineC#\\Program.cs",
-              "ViewState": "AgIAABsAAAAAAAAAAAAYwC8AAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-06-23T11:30:35.744Z",
               "EditorCaption": ""

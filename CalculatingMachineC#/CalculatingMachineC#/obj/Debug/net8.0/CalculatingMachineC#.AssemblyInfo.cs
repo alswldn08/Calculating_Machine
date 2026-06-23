@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CalculatingMachineC#")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+fc040100dfd9d52d6f9b0648ffd78f365876cedd")]
 [assembly: System.Reflection.AssemblyProductAttribute("CalculatingMachineC#")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CalculatingMachineC#")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\jiwoo\\source\\repos\\CalculatingMachineC#\\CalculatingMachineC#\\CalculatingMachineC#.csproj": {}
+    "C:\\Users\\jiwoo\\Calculating_Machine\\CalculatingMachineC#\\CalculatingMachineC#\\CalculatingMachineC#.csproj": {}
   },
   "projects": {
-    "C:\\Users\\jiwoo\\source\\repos\\CalculatingMachineC#\\CalculatingMachineC#\\CalculatingMachineC#.csproj": {
+    "C:\\Users\\jiwoo\\Calculating_Machine\\CalculatingMachineC#\\CalculatingMachineC#\\CalculatingMachineC#.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\jiwoo\\source\\repos\\CalculatingMachineC#\\CalculatingMachineC#\\CalculatingMachineC#.csproj",
+        "projectUniqueName": "C:\\Users\\jiwoo\\Calculating_Machine\\CalculatingMachineC#\\CalculatingMachineC#\\CalculatingMachineC#.csproj",
         "projectName": "CalculatingMachineC#",
-        "projectPath": "C:\\Users\\jiwoo\\source\\repos\\CalculatingMachineC#\\CalculatingMachineC#\\CalculatingMachineC#.csproj",
+        "projectPath": "C:\\Users\\jiwoo\\Calculating_Machine\\CalculatingMachineC#\\CalculatingMachineC#\\CalculatingMachineC#.csproj",
         "packagesPath": "C:\\Users\\jiwoo\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\jiwoo\\source\\repos\\CalculatingMachineC#\\CalculatingMachineC#\\obj\\",
+        "outputPath": "C:\\Users\\jiwoo\\Calculating_Machine\\CalculatingMachineC#\\CalculatingMachineC#\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
