@@ -1,0 +1,14 @@
+C:\Users\jiwoo\source\repos\CalculatingMachineC#\CalculatingMachineC#\bin\Debug\net8.0\CalculatingMachineC#.exe
+C:\Users\jiwoo\source\repos\CalculatingMachineC#\CalculatingMachineC#\bin\Debug\net8.0\CalculatingMachineC#.deps.json
+C:\Users\jiwoo\source\repos\CalculatingMachineC#\CalculatingMachineC#\bin\Debug\net8.0\CalculatingMachineC#.runtimeconfig.json
+C:\Users\jiwoo\source\repos\CalculatingMachineC#\CalculatingMachineC#\bin\Debug\net8.0\CalculatingMachineC#.dll
+C:\Users\jiwoo\source\repos\CalculatingMachineC#\CalculatingMachineC#\bin\Debug\net8.0\CalculatingMachineC#.pdb
+C:\Users\jiwoo\source\repos\CalculatingMachineC#\CalculatingMachineC#\obj\Debug\net8.0\CalculatingMachineC#.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jiwoo\source\repos\CalculatingMachineC#\CalculatingMachineC#\obj\Debug\net8.0\CalculatingMachineC#.AssemblyInfoInputs.cache
+C:\Users\jiwoo\source\repos\CalculatingMachineC#\CalculatingMachineC#\obj\Debug\net8.0\CalculatingMachineC#.AssemblyInfo.cs
+C:\Users\jiwoo\source\repos\CalculatingMachineC#\CalculatingMachineC#\obj\Debug\net8.0\CalculatingMachineC#.csproj.CoreCompileInputs.cache
+C:\Users\jiwoo\source\repos\CalculatingMachineC#\CalculatingMachineC#\obj\Debug\net8.0\CalculatingMachineC#.dll
+C:\Users\jiwoo\source\repos\CalculatingMachineC#\CalculatingMachineC#\obj\Debug\net8.0\refint\CalculatingMachineC#.dll
+C:\Users\jiwoo\source\repos\CalculatingMachineC#\CalculatingMachineC#\obj\Debug\net8.0\CalculatingMachineC#.pdb
+C:\Users\jiwoo\source\repos\CalculatingMachineC#\CalculatingMachineC#\obj\Debug\net8.0\CalculatingMachineC#.genruntimeconfig.cache
+C:\Users\jiwoo\source\repos\CalculatingMachineC#\CalculatingMachineC#\obj\Debug\net8.0\ref\CalculatingMachineC#.dll
